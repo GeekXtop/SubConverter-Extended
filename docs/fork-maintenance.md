@@ -39,6 +39,6 @@
 
 | 日期 | 事项 | 摘要 |
 | --- | --- | --- |
-| 2026-12-11 | 上游同步 + CI 治理与文档精简 | 上游 `620bb2e` (`v1.11.4`) → `9f5b856` (`v1.13.0`)（+80 提交，12 标签）；17 个 fork 提交 `--onto` 零冲突变基，备份 `backup/local-customizations-pre-sync-20261211` (`5b77fe1`)；仓库级禁用 9 个上游工作流、清理历史失败记录、`build-fork-ghcr.yml` 升级至 Node 24 Action；移除 `docs/superpowers/` 并精简本手册。 |
+| 2026-12-11 | 上游同步 + CI 治理 + 105 部署 | 上游 `620bb2e` (`v1.11.4`) → `9f5b856` (`v1.13.0`)（+80 提交，12 标签）；17 提交 `--onto` 零冲突变基，备份 `backup/local-customizations-pre-sync-20261211` (`5b77fe1`)；禁用 9 个上游工作流并升级 `build-fork-ghcr.yml` 至 Node 24 Action；移除 `docs/superpowers/` 并精简手册；105 容器更新至 `local-1b4c3f372a4b`（GHCR 索引 `sha256:37013b13…`，通过本机代理拉取后 `docker load` 导入）并验收通过。 |
 | 2026-11-11 | 上游同步 + 105 部署 | 上游 `9c95d23` → `620bb2e` (`v1.11.4`)（+31 提交，8 标签），14 提交零冲突变基，备份 `backup/local-customizations-pre-sync-20261111` (`1fec0b2`)；105 容器更新至 `local-6d8644b54778`（`sha256:206f4c13…`）并通过核验。 |
 | 2026-10-27 | 历史重写同步 + CI 修复 + 部署 | 上游强推重写后改用 `master` reset + `--onto` 重放 11 个 fork 提交；内联容器冒烟步骤替代上游已删本地 action；105 更新至 `local-b8e6d0786f0a`（`sha256:dd7c78ed…`）。 |

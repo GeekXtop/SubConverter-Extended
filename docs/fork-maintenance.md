@@ -37,6 +37,13 @@
 
 ## 维护台账
 
+### 2026-12-11 例行上游同步（无历史重写）
+
+- 上游前进 80 个提交（`620bb2e` `v1.11.4` → `9f5b856` `v1.13.0`，未重写历史），`master` 重置同步并强推；新增标签 `v1.11.5`–`v1.11.14`、`v1.12.0`、`v1.13.0` 共 12 个推送至 `origin`。
+- `local-customizations` 17 个提交 `--onto` 变基，**零冲突**：上游本轮改动（MRS 规则集展开、`proxy_provider.health_check_url`、`dialer-proxy:` 前缀、Surge 6 原生 VLESS、缓存限容与 DNS 并发优化、工厂 `base` 打包分层等）与 fork 修改点完全错开；`kDefaultExternalConfig` 硬编码默认、示例远程默认、默认 ruleset 远程条目均原样保留，fork 意图全部仍然必要。
+- 验证：`unittest discover -s tests` 7 项测试全绿、`scripts/ci/dependency_snapshot.py check` 通过、`git diff --check` 无异常、净差异仅包含 fork 专属或预期改动（16 文件），且 `settings.cpp` 策略改动逐字节一致。
+- 变基前状态备份：本地分支 `backup/local-customizations-pre-sync-20261211`（`5b77fe1`）。
+
 ### 2026-11-11 部署更新（192.168.100.105）
 
 - 镜像：`local-b8e6d0786f0a`（digest `sha256:dd7c78ed…`）→ `local-6d8644b54778`（digest `sha256:206f4c13…`）。
